@@ -25,3 +25,9 @@ Review: https://lolbas-project.github.io/
 17. Get-Service | Where-Object {$._Status -eq "Running"}
 18. Get-Service | Where-Object {$._Status -eq "Stopped"}
 19. Get-WMI-Object win32_service | select Name, DisplayName, State, PathName
+20. icacles "C:\Program Files" /t
+21. icacles "C:\Users\Public"
+22. icacles "C:\ProgramData"
+23. Get-ScheduledTask
+24. Get-ComputerInfo
+25. tree c:\

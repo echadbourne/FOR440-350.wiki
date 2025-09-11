@@ -12,3 +12,5 @@ Review: https://lolbas-project.github.io/
 4. [netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) -a
 5. netstat -s
 6. netstat -a -b
+7. [tasklist](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tasklist)
+8. tasklist

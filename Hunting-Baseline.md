@@ -14,4 +14,6 @@ Review: https://lolbas-project.github.io/
 6. netstat -a -b
 7. [Get-Process](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process?view=powershell-7.5) (Powershell)
 8. Get-Process | Select-Object Name, ID, Path | Format-Table
-9. Get-Process
+9. Get-Process -IncludeUserName
+10. Get-Module
+11. 

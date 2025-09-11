@@ -16,4 +16,4 @@ Review: https://lolbas-project.github.io/
 8. Get-Process | Select-Object Name, ID, Path | Format-Table
 9. Get-Process -IncludeUserName
 10. Get-Module
-11. 
+11. Get-Service | Where-Object {$_.Status -eq "Running"}

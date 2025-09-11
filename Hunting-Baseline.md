@@ -12,5 +12,6 @@ Review: https://lolbas-project.github.io/
 4. [netstat](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat) -a
 5. netstat -s
 6. netstat -a -b
-7. Get-Process (Powershell)
-8. Get-Process
+7. [Get-Process](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process?view=powershell-7.5) (Powershell)
+8. Get-Process | Select-Object Name, ID, Path | Format-Table
+9. Get-Process

@@ -20,4 +20,8 @@ Review: https://lolbas-project.github.io/
 12. net accounts
 13. net user
 14. net localgroup
-15. 
+15. Get-LocalGroup | Get-LocalGroupMember
+16. Get-Service
+17. Get-Service | Where-Object {$._Status -eq "Running"}
+18. Get-Service | Where-Object {$._Status -eq "Stopped"}
+19. Get-WMI-Object win32_service | select Name, DisplayName, State, PathName

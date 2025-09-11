@@ -31,3 +31,5 @@ Review: https://lolbas-project.github.io/
 23. Get-ScheduledTask
 24. Get-ComputerInfo
 25. tree c:\
+
+Compress with `makecab [filename]`

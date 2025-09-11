@@ -17,3 +17,7 @@ Review: https://lolbas-project.github.io/
 9. Get-Process -IncludeUserName
 10. Get-Module
 11. Get-Service | Where-Object {$_.Status -eq "Running"}
+12. net accounts
+13. net user
+14. net localgroup
+15. 

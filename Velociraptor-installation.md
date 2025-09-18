@@ -11,4 +11,8 @@ Start the installation wizard with:
 Now create an installation package with the server.config.yaml
 ```
 ./velociraptor-v0.75.2-linux-amd64 --config server.config.yaml debian server --binary [full path of downloaded binary]
+sudo dpkg -i velociraptor-server-0.75.2.amd64.deb
 ```
+
+>> I ran to an issue where the "dpkg frontend lock was locked by another process with pid 9422," I had to run ` sudo dpkg-reconfigure -plow unattended-upgrades` and turn it off to kill the process. Alternatively, you can run `sudo kill 9422'
+

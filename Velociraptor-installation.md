@@ -21,3 +21,5 @@ Restart and check the status of the service with:
 systemctl restart velociraptor_server.service
 systemctl status velociraptor_server.service
 ```
+
+Open the web interface by going to https://127.0.0.1:8889 and sign in with the username and password you set

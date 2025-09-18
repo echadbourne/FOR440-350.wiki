@@ -9,6 +9,7 @@ Start the installation wizard with:
 ./velociraptor-v0.75.2-linux-amd64 config generate -i
 ```
 - I set the admin user to my firstname.lastname and my default password
+- When it asks you to set a domain name do not do this, and leave it at localhost. If you do set it, you will need to change the config files later to have the ip address of the server rather than the name you set
 
 Now create an installation package with the server.config.yaml
 ```
@@ -38,4 +39,9 @@ Then click on the new entry and go to the "Uploaded Files" tab. Under vfs_path t
 
 <img width="1137" height="417" alt="image" src="https://github.com/user-attachments/assets/59b4b3ec-024f-4c65-a594-32823ff1c5d3" />
 
-After the msi runs, velociraptor should be in the "services" of the client
+After the msi runs, velociraptor should be in the "services" of the client. Then, if you go back to the ubuntu server, it should show up in the client list when you click the search button
+
+<img width="1198" height="342" alt="image" src="https://github.com/user-attachments/assets/e072ed3f-e912-4fd8-ac1e-0d3bcbe097af" />
+
+
+

@@ -1,5 +1,7 @@
 Reference: https://kravensecurity.com/threat-hunting-with-velociraptor-environment-setup/
 
+## Server Installation
+
 Start by downloading the latest debian linux package from https://docs.velociraptor.app/downloads/
 
 Start the installation wizard with: 
@@ -23,3 +25,17 @@ systemctl status velociraptor_server.service
 ```
 
 Open the web interface by going to https://127.0.0.1:8889 and sign in with the username and password you set
+
+## Client Installation
+
+On the server, go to the server artifacts tab, create a new collection (+) and search for Server.Utils.CreateMSI
+
+<img width="1142" height="657" alt="image" src="https://github.com/user-attachments/assets/a8e5e8e4-c642-4df0-853a-36178eae971a" />
+
+Select it, then select launch
+
+Then click on the new entry and go to the "Uploaded Files" tab. Under vfs_path there is a file you can download. Download it, and get it to the client. Once there, run it on the client.
+
+<img width="1137" height="417" alt="image" src="https://github.com/user-attachments/assets/59b4b3ec-024f-4c65-a594-32823ff1c5d3" />
+
+After the msi runs, velociraptor should be in the "services" of the client

@@ -14,5 +14,10 @@ Now create an installation package with the server.config.yaml
 sudo dpkg -i velociraptor-server-0.75.2.amd64.deb
 ```
 
->> I ran to an issue where the "dpkg frontend lock was locked by another process with pid 9422," I had to run ` sudo dpkg-reconfigure -plow unattended-upgrades` and turn it off to kill the process. Alternatively, you can run `sudo kill 9422'
+> I ran to an issue where the "dpkg frontend lock was locked by another process with pid 9422," I had to run ` sudo dpkg-reconfigure -plow unattended-upgrades` and turn it off to kill the process. Alternatively, you can run `sudo kill 9422'
 
+Restart and check the status of the service with:
+```
+systemctl restart velociraptor_server.service
+systemctl status velociraptor_server.service
+```

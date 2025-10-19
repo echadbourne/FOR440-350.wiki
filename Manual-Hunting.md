@@ -13,3 +13,5 @@ Task Details - `Get-ScheduledTask -TaskName "SystemMaintenanceTask" | Select-Obj
  - (command).Triggers
  - (command).Principal
  - 2-3am might be a suspicious time
+
+Legitimate Tasks are in \Microsoft\Windows\

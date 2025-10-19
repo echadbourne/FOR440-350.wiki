@@ -15,3 +15,5 @@ Task Details - `Get-ScheduledTask -TaskName "SystemMaintenanceTask" | Select-Obj
  - 2-3am might be a suspicious time
 
 Legitimate Tasks are in \Microsoft\Windows\
+
+Check when a task is created - `Get-ScheduledTask -TaskName "TaskName" | Select-Object Date, Author, TaskName`

@@ -1,0 +1,5 @@
+
+`Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Select-Object ProcessId, CommandLine | Format-Table -wrap`
+- Remove with `Stop-Process -ID [ID] -Force`
+
+Remove a service with `sc delete [ServiceName]`

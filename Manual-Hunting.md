@@ -5,3 +5,10 @@
 Remove a service with `sc delete [ServiceName]`
 
 Task and service hunting - search for "Custom"
+
+Tasks - with no task path
+
+Task Details - `Get-ScheduledTask -TaskName "SystemMaintenanceTask" | Select-Object *`
+ - (command).Actions
+ - (command).Triggers
+ - (command).Principal

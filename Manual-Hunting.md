@@ -12,3 +12,4 @@ Task Details - `Get-ScheduledTask -TaskName "SystemMaintenanceTask" | Select-Obj
  - (command).Actions
  - (command).Triggers
  - (command).Principal
+ - 2-3am might be a suspicious time

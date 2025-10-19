@@ -3,3 +3,5 @@
 - Remove with `Stop-Process -ID [ID] -Force`
 
 Remove a service with `sc delete [ServiceName]`
+
+Task and service hunting - search for "Custom"

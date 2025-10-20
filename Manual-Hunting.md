@@ -1,10 +1,20 @@
+## Processes
+
+Get-Process -IncludeUserName | Select-Object Name, Path
+- Requires Admin
 
 `Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Select-Object ProcessId, CommandLine | Format-Table -wrap`
 - Remove with `Stop-Process -ID [ID] -Force`
 
+## Services
+
+`Get-Service`
+
 Remove a service with `sc delete [ServiceName]`
 
 Task and service hunting - search for "Custom"
+
+## Tasks
 
 Tasks - with no task path
 

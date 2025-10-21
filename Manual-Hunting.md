@@ -1,6 +1,6 @@
 ## Processes
 
-Get-Process -IncludeUserName | Select-Object Name, Path
+`Get-Process -IncludeUserName | Select-Object Name, Path`
 - Requires Admin
 
 `Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Select-Object ProcessId, CommandLine | Format-Table -wrap`

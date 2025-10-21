@@ -27,3 +27,14 @@ Task Details - `Get-ScheduledTask -TaskName "SystemMaintenanceTask" | Select-Obj
 Legitimate Tasks are in \Microsoft\Windows\
 
 Check when a task is created - `Get-ScheduledTask -TaskName "TaskName" | Select-Object Date, Author, TaskName`
+
+## Open Ports
+
+`netstat -ano`
+ - 4444 - default port for a common pentesting/hacking tool
+ - 8888 - Commonly used by web proxies and malware
+ - 31337 - leetspeak for ELEET, known hacker port
+
+`netstat -ano | findstr "4444"` - Note the process ID, then `Get-Process -Id [PID]`
+
+`Stop-Process -Id [PID]`

@@ -3,3 +3,9 @@
 Suspicious Accounts:
 - Administators
 - SYSTEM_SERVICE
+
+`Get-ScheduledTask`
+
+Investigate Scheduled Tasks with no task path 
+
+<img width="963" height="374" alt="Screenshot 2025-10-26 at 1 36 47 PM" src="https://github.com/user-attachments/assets/0bb94738-1dae-41e3-8d6a-bf01806774f9" />

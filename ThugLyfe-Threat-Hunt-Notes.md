@@ -9,3 +9,9 @@ Suspicious Accounts:
 Investigate Scheduled Tasks with no task path 
 
 <img width="963" height="374" alt="Screenshot 2025-10-26 at 1 36 47 PM" src="https://github.com/user-attachments/assets/0bb94738-1dae-41e3-8d6a-bf01806774f9" />
+
+`Get-ChildItem -Path c:\users\public -file -recurse`
+
+Investigate suspicious files
+
+<img width="650" height="266" alt="Screenshot 2025-10-26 at 1 48 25 PM" src="https://github.com/user-attachments/assets/4703b2d5-1f0e-4627-acce-0ff1bcee2c6a" />

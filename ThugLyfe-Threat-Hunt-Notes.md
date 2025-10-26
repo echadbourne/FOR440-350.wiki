@@ -15,3 +15,8 @@ Investigate Scheduled Tasks with no task path
 Investigate suspicious files
 
 <img width="650" height="266" alt="Screenshot 2025-10-26 at 1 48 25 PM" src="https://github.com/user-attachments/assets/4703b2d5-1f0e-4627-acce-0ff1bcee2c6a" />
+
+To work on next:
+- Display content in users folder
+- fix icacls
+- Further investigation on other stuff

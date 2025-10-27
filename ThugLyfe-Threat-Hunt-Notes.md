@@ -14,12 +14,20 @@ The task was created not too long ago
 
 <img width="695" height="366" alt="Screenshot 2025-10-27 at 2 35 04 PM" src="https://github.com/user-attachments/assets/edf9a734-3612-4613-b703-21bd49b110d5" />
 
+When it triggers it calls an unknown svchost.exe
+
+<img width="760" height="133" alt="Screenshot 2025-10-27 at 2 36 43 PM" src="https://github.com/user-attachments/assets/43af6889-1f62-4cfc-a486-5b2a20b69b84" />
+
 
 `Get-ChildItem -Path c:\users\public -file -recurse`
 
 Investigate suspicious files
 
 <img width="650" height="266" alt="Screenshot 2025-10-26 at 1 48 25 PM" src="https://github.com/user-attachments/assets/4703b2d5-1f0e-4627-acce-0ff1bcee2c6a" />
+
+svchost.exe from suspicious task
+
+<img width="760" height="133" alt="Screenshot 2025-10-27 at 2 36 43 PM" src="https://github.com/user-attachments/assets/43af6889-1f62-4cfc-a486-5b2a20b69b84" />
 
 To work on next:
 - Display content in users folder

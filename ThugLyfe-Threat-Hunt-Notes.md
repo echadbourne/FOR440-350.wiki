@@ -52,6 +52,9 @@ SecurityUpdate is a hidden folder
 
 <img width="641" height="408" alt="Screenshot 2025-10-27 at 2 41 20 PM" src="https://github.com/user-attachments/assets/dcfc879c-b5f3-462d-a292-c16572d0da02" />
 
+<img width="589" height="268" alt="image" src="https://github.com/user-attachments/assets/cd01e09f-0be1-4e3d-9b32-d4d23e8881fc" />
+
+
 To work on next:
 - Display content in users folder
 - fix icacls

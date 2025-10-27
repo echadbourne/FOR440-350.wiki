@@ -29,6 +29,10 @@ svchost.exe from suspicious task
 
 <img width="760" height="133" alt="Screenshot 2025-10-27 at 2 36 43 PM" src="https://github.com/user-attachments/assets/43af6889-1f62-4cfc-a486-5b2a20b69b84" />
 
+Security
+
+<img width="641" height="408" alt="Screenshot 2025-10-27 at 2 41 20 PM" src="https://github.com/user-attachments/assets/dcfc879c-b5f3-462d-a292-c16572d0da02" />
+
 To work on next:
 - Display content in users folder
 - fix icacls

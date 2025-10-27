@@ -56,6 +56,5 @@ SecurityUpdate is a hidden folder
 
 
 To work on next:
-- Display content in users folder
-- fix icacls
-- Further investigation on other stuff
+- Event Viewer for Registry Key
+- Report on sus files

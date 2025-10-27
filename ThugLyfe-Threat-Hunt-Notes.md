@@ -1,3 +1,13 @@
+## Pre Deployment:
+<img width="557" height="217" alt="image" src="https://github.com/user-attachments/assets/ca4e9fd0-df15-4387-ac51-dc0840ad4674" />
+<img width="952" height="307" alt="image" src="https://github.com/user-attachments/assets/fde774bd-08f3-46db-baf7-2950c5307dcd" />
+<img width="962" height="531" alt="image" src="https://github.com/user-attachments/assets/8b7a9e86-6a15-44f1-8e71-045fa2bd4b74" />
+<img width="609" height="696" alt="image" src="https://github.com/user-attachments/assets/a53c02e8-2920-4534-90d0-3df575dbd8e5" />
+<img width="1011" height="285" alt="image" src="https://github.com/user-attachments/assets/fed9f210-3ddc-410e-8fc1-6745df62062e" />
+
+
+## Post Deployment:
+
 `net accounts` 
 
 Suspicious Accounts:

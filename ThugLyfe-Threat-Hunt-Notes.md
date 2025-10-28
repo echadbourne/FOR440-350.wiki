@@ -55,6 +55,13 @@ SecurityUpdate is a hidden folder
 <img width="589" height="268" alt="image" src="https://github.com/user-attachments/assets/cd01e09f-0be1-4e3d-9b32-d4d23e8881fc" />
 
 
+Event Viewer Registry Key Changes
+
+<img width="864" height="731" alt="Screenshot 2025-10-28 at 11 15 44 AM" src="https://github.com/user-attachments/assets/d65d545d-4489-42d6-9192-ff711ac43820" />
+
+<img width="870" height="747" alt="Screenshot 2025-10-28 at 11 16 12 AM" src="https://github.com/user-attachments/assets/f4e67a25-0205-4e63-953e-aab46b03c25b" />
+
+
 To work on next:
 - Event Viewer for Registry Key
 - Report on sus files

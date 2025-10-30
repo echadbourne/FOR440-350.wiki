@@ -55,3 +55,4 @@ Current typical users on this system are:
 Run `groups [username]` to see what groups the account is in. Run `id [username]` to show it with the id #s
 - Can also run `cat /etc/passwd | grep [username]` to get more information
 - Check if a user has admin privledges with `sudo -l -U [username]`
+- See when a user was created with `grep [username] /var/log/auth.log`

@@ -1,3 +1,4 @@
+# Windows
 ## Processes
 
 `Get-Process -IncludeUserName | Select-Object Name, Path`
@@ -39,3 +40,14 @@ Check when a task is created - `Get-ScheduledTask -TaskName "TaskName" | Select-
 `netstat -ano | findstr "4444"` - Note the process ID, then `Get-Process -Id [PID]`
 
 `Stop-Process -Id [PID]`
+
+# Linux
+
+## Suspicious Users
+
+`grep -v '/nologin\|/false' /etc/passwd | cut -d: -f1`
+
+Current typical users on this system are:
+- root
+- sync
+- champuser

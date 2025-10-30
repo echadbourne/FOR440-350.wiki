@@ -51,3 +51,6 @@ Current typical users on this system are:
 - root
 - sync
 - champuser
+
+Run `groups [username]` to see what groups the account is in. Run `id [username]` to show it with the id #s
+- Can also run `cat /etc/passwd | grep [username]` to get more information

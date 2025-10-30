@@ -56,3 +56,4 @@ Run `groups [username]` to see what groups the account is in. Run `id [username]
 - Can also run `cat /etc/passwd | grep [username]` to get more information
 - Check if a user has admin privledges with `sudo -l -U [username]`
 - See when a user was created with `grep [username] /var/log/auth.log`
+- Check for associated processes with `ps aux | grep [username]`

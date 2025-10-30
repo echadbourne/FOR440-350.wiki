@@ -64,3 +64,8 @@ General suspicious users checks
 - Check for users with empty passwords (CRITICAL security issue) `sudo awk -F: '($2 == "" || $2 == "!") {print $1}' /etc/shadow`
 - Check recently created users (look at /etc/passwd modification time) `ls -lt /etc/passwd /etc/shadow /etc/group`
 - Check user's shell (suspicious if legitimate service account has /bin/bash) `grep -E 'svc_|admin_|webadmin' /etc/passwd`
+
+## Groups
+
+`cut -d: -f1 /etc/group` - List all groups
+`getent [groupname]` - check users in groups

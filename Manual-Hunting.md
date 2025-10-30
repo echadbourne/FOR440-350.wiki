@@ -67,5 +67,5 @@ General suspicious users checks
 
 ## Groups
 
-`cut -d: -f1 /etc/group` - List all groups
+`cut -d: -f1 /etc/group` - List all groups (to see a less cut down version, `cat /etc/group`
 `getent [groupname]` - check users in groups

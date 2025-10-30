@@ -58,3 +58,9 @@ Run `groups [username]` to see what groups the account is in. Run `id [username]
 - See when a user was created with `grep [username] /var/log/auth.log`
 - Check for associated processes with `ps aux | grep [username]`
 - Check home directory for suspicious files `sudo ls -la /home/[username]`
+
+General suspicious users checks
+- Check for users with UID 0 (root privileges) `awk -F: '$3 == 0 {print $1}' /etc/passwd`
+- Check for users with empty passwords (CRITICAL security issue) `sudo awk -F: '($2 == "" || $2 == "!") {print $1}' /etc/shadow`
+- Check recently created users (look at /etc/passwd modification time) `ls -lt /etc/passwd /etc/shadow /etc/group`
+- Check user's shell (suspicious if legitimate service account has /bin/bash) `grep -E 'svc_|admin_|webadmin' /etc/passwd`

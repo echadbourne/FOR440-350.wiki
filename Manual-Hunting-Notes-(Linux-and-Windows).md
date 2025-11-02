@@ -85,3 +85,8 @@ Note the PID, then investigate:
 - `ps aux | grep [PID]`
 - `ls -la /proc/[PID]/exe` - investigate process location
 - `sudo lsof -p [PID]` - check open files
+
+## Processes
+
+`ps aux` - show process tree with `ps auxf`
+- Check for suspicious processes with `ps aux | grep -E '(bash|sh|nc|ncat|python|perl)'`

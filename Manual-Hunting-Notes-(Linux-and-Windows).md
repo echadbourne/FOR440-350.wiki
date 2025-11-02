@@ -71,3 +71,8 @@ General suspicious users checks
 
 `getent [groupname]` - check users in groups
 - Sudo for Debian, Wheel for CentOS and RHEL
+
+## Network
+
+`ss -tuln` - list all active network connections
+- `sudo ss -tulnp` to list processes with it

@@ -111,3 +111,5 @@ Key difference: Legitimate software has:
 - Not long-running bash scripts
 
 Processes with no terminal: `ps aux | awk '$7 == "?"'`
+
+Recently started processes: `ps -eo pid,etime,cmd --sort=start_time | head -20`

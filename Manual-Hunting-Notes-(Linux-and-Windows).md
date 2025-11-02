@@ -80,3 +80,8 @@ General suspicious users checks
 Check details with:
 - `sudo lsof -i :[port]`
 - `sudo ss -tulnp | grep [port]`
+
+Note the PID, then investigate:
+- `ps aux | grep [PID]`
+- `ls -la /proc/[PID]/exe` - investigate process location
+- `sudo lsof -p [PID]` - check open files

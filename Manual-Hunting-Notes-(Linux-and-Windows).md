@@ -65,7 +65,7 @@ General suspicious users checks
 - Check recently created users (look at /etc/passwd modification time) `ls -lt /etc/passwd /etc/shadow /etc/group`
 - Check user's shell (suspicious if legitimate service account has /bin/bash) `grep -E 'svc_|admin_|webadmin' /etc/passwd`
 
-Remove with `sudo userdel -r [username]
+Remove with `sudo userdel -r [username]`
 
 ## Groups
 
@@ -73,6 +73,8 @@ Remove with `sudo userdel -r [username]
 
 `getent [groupname]` - check users in groups
 - Sudo for Debian, Wheel for CentOS and RHEL
+
+Remove with `sudo groupdel [groupname]`
 
 ## Network
 
@@ -87,8 +89,6 @@ Note the PID, then investigate:
 - `ps aux | grep [PID]`
 - `ls -la /proc/[PID]/exe` - investigate process location
 - `sudo lsof -p [PID]` - check open files
-
-Remove with `sudo groupdel [groupname]`
 
 ## Processes
 

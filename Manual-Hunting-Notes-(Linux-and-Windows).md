@@ -65,6 +65,8 @@ General suspicious users checks
 - Check recently created users (look at /etc/passwd modification time) `ls -lt /etc/passwd /etc/shadow /etc/group`
 - Check user's shell (suspicious if legitimate service account has /bin/bash) `grep -E 'svc_|admin_|webadmin' /etc/passwd`
 
+Remove with `userdel -r [username]
+
 ## Groups
 
 `cut -d: -f1 /etc/group` - List all groups (to see a less cut down version, `cat /etc/group`

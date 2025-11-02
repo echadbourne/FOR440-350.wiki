@@ -90,3 +90,4 @@ Note the PID, then investigate:
 
 `ps aux` - show process tree with `ps auxf`
 - Check for suspicious processes with `ps aux | grep -E '(bash|sh|nc|ncat|python|perl)'`
+- Can also just do '(bash|ncat|perl)

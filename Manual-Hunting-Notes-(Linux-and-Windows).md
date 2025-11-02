@@ -91,3 +91,23 @@ Note the PID, then investigate:
 `ps aux` - show process tree with `ps auxf`
 - Check for suspicious processes with `ps aux | grep -E '(bash|sh|nc|ncat|python|perl)'`
 - Can also just do '(bash|ncat|perl)
+- Check if a process is long running `ps -eo pid,etime,cmd | grep bash`
+
+Cat the location of the suspicious process to see what its doing
+
+NOTE: The following locations are common places for malware
+- /opt - commercial software also runs from here
+- /tmp - temporary files and installation scripts
+- /var/tmp - long term temporary files
+- /dev/shm
+
+`ps aux | grep -E '(/tmp|/var/tmp|/dev/shm|/opt)'` - running from suspicious locations
+
+Key difference: Legitimate software has:
+- Proper package installation (dpkg, rpm)
+- Known vendor names
+- Proper directory structure (/opt/vendor/product/)
+- Service files in /etc/systemd/system/
+- Not long-running bash scripts
+
+Processes with no terminal: `ps aux | awk '$7 == "?"'`

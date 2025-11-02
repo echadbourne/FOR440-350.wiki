@@ -76,3 +76,7 @@ General suspicious users checks
 
 `ss -tuln` - list all active network connections
 - `sudo ss -tulnp` to list processes with it
+
+Check details with:
+- `sudo lsof -i :[port]`
+- `sudo ss -tulnp | grep [port]`

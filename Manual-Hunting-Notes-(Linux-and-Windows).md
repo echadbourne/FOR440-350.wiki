@@ -96,7 +96,7 @@ End with `kill [PID]`
 
 `ps aux` - show process tree with `ps auxf`
 - Check for suspicious processes with `ps aux | grep -E '(bash|sh|nc|ncat|python|perl)'`
-- Can also just do '(bash|ncat|perl)
+- Can also just do `(bash|ncat|perl)`
 - Check if a process is long running `ps -eo pid,etime,cmd | grep bash`
 
 Cat the location of the suspicious process to see what its doing

@@ -90,6 +90,8 @@ Note the PID, then investigate:
 - `ls -la /proc/[PID]/exe` - investigate process location
 - `sudo lsof -p [PID]` - check open files
 
+End with `kill [PID]`
+
 ## Processes
 
 `ps aux` - show process tree with `ps auxf`

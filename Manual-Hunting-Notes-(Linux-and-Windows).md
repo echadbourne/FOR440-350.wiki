@@ -119,3 +119,9 @@ Key difference: Legitimate software has:
 Processes with no terminal: `ps aux | awk '$7 == "?"'`
 
 Recently started processes: `ps -eo pid,etime,cmd --sort=start_time | head -20`
+
+## Services
+
+`systemctl list-unit-files --type=service`
+- `systemctl status [service]`
+- `systemctl cat [service]`

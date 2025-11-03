@@ -129,3 +129,8 @@ Recently started processes: `ps -eo pid,etime,cmd --sort=start_time | head -20`
 Check when the service was created
 - `ls -la /etc/systemd/system/system-update-custom.service`
 - `stat /etc/systemd/system/system-update-custom.service`
+
+To Remove:
+- `sudo systemctl stop [service]`
+- `sudo systemctl disable [service]`
+- `sudo rm [service location]`

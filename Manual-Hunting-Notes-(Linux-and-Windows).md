@@ -125,3 +125,7 @@ Recently started processes: `ps -eo pid,etime,cmd --sort=start_time | head -20`
 `systemctl list-unit-files --type=service`
 - `systemctl status [service]`
 - `systemctl cat [service]`
+
+Check when the service was created
+- `ls -la /etc/systemd/system/system-update-custom.service`
+- `stat /etc/systemd/system/system-update-custom.service`

@@ -134,3 +134,48 @@ To Remove:
 - `sudo systemctl stop [service]`
 - `sudo systemctl disable [service]`
 - `sudo rm [service location]`
+
+## Scheduled Tasks
+
+`sudo crontab -l` - root's crontab
+
+Check all user crontabs
+```
+for user in $(cut -f1 -d: /etc/passwd); do 
+
+    echo "=== Crontab for $user ==="
+
+    sudo crontab -u $user -l 2>/dev/null
+
+done
+```
+
+Check system-wide cron jobs
+```
+ls -la /etc/cron.d/
+
+ls -la /etc/cron.daily/
+
+ls -la /etc/cron.hourly/
+
+ls -la /etc/cron.monthly/
+
+ls -la /etc/cron.weekly/
+
+cat /etc/crontab
+```
+
+### For Further Analysis
+
+`cat` the cron job scrips
+
+Check when they were created:
+- `ls -la /opt/scheduled_tasks`
+- `stat /opt/scheduled_tasks/[script]`
+
+Check cron execution logs:
+- `grep CRON /var/log/syslog | tail -20`
+- `grep CRON /var/log/cron | tail -20` - RHEL/CentOS
+
+Check for execution of suspicious scripts
+- `grep -E '(system_maintenance|data_backup)' /var/log/syslog`

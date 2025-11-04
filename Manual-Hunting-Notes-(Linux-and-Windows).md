@@ -185,3 +185,19 @@ Check for execution of suspicious scripts
 `ls -la /tmp/system_config.txt`
 
 `ls -la /opt/credentials.txt`
+
+## SETUID and SETGUID
+
+```
+# Find all SUID files
+
+find / -perm -4000 -type f 2>/dev/null
+
+# Find all SGID files
+
+find / -perm -2000 -type f 2>/dev/null
+
+# Find both SUID and SGID files
+
+find / -perm /6000 -type f 2>/dev/null
+``` 

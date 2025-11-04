@@ -179,3 +179,9 @@ Check cron execution logs:
 
 Check for execution of suspicious scripts
 - `grep -E '(system_maintenance|data_backup)' /var/log/syslog`
+
+## File Permissions
+
+`ls -la /tmp/system_config.txt`
+
+`ls -la /opt/credentials.txt`

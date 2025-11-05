@@ -137,6 +137,12 @@ Check cron execution logs:
 Check for execution of suspicious scripts
 - `grep -E '(system_maintenance|data_backup)' /var/log/syslog`
 
+### To Remove
+
+Remove suspicious files, then:
+- `sudo crontab -e` - select an editor then remove the jobs you don't want
+  - Run this as not sudo for crontabs that aren't root
+
 ## File Permissions
 
 `ls -la /tmp/system_config.txt`

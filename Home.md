@@ -1,1 +1,3 @@
-Welcome to the FOR440 wiki!
+Manual Hunting Notes:
+
+[[Manual Hunting Notes (Linux and Windows)]]

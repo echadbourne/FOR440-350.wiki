@@ -157,7 +157,7 @@ Remove with `rm [file location]`
 
 Find all SUID Files
 
-`find / -perm 4000 -type f 2>/dev/null`
+`find / -perm -4000 -type f 2>/dev/null`
 
 Find all SGID files
 

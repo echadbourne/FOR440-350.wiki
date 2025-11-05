@@ -145,9 +145,13 @@ Remove suspicious files, then:
 
 ## File Permissions
 
-`ls -la /tmp/system_config.txt`
+`ls -la /tmp/`
 
-`ls -la /opt/credentials.txt`
+`ls -la /opt/`
+
+Look for files with very privileged permissions
+
+Remove with `rm [file location]`
 
 ## SETUID and SETGUID
 

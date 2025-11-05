@@ -155,16 +155,14 @@ Remove with `rm [file location]`
 
 ## SETUID and SETGUID
 
-```
-# Find all SUID files
+Find all SUID Files
 
-find / -perm -4000 -type f 2>/dev/null
+`find / -perm 4000 -type f 2>/dev/null`
 
-# Find all SGID files
+Find all SGID files
 
-find / -perm -2000 -type f 2>/dev/null
+`find / -perm -2000 -type f 2>/dev/null`
 
-# Find both SUID and SGID files
+Find both SUID and SGID files
 
-find / -perm /6000 -type f 2>/dev/null
-``` 
+`find / -perm /6000 -type f 2>/dev/null`

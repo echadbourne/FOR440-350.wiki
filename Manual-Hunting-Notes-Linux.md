@@ -28,7 +28,7 @@ Remove with `sudo userdel -r [username]`
 
 `cut -d: -f1 /etc/group` - List all groups (to see a less cut down version, `cat /etc/group`
 
-`getent [groupname]` - check users in groups
+`getent group [groupname]` - check users in groups
 - Sudo for Debian, Wheel for CentOS and RHEL
 
 Remove with `sudo groupdel [groupname]`

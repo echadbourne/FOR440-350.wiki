@@ -7,3 +7,5 @@ Sus service
 
 Sus scheduled task (crontab)
 - sudo crontab -l
+
+Bunch of sus files in /var/tmp

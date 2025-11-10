@@ -3,6 +3,7 @@ Sus Users
 
 Sus service
 - thuglyfe
+- Points to: /var/tmp/SecurityUpdate/svchost
 
 Sus scheduled task (crontab)
 - sudo crontab -l

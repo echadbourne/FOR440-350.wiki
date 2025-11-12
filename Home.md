@@ -9,7 +9,7 @@
 
 - [[Velociraptor Installation]]
 
-# Malware Analysis
+# Malware Analysis (350)
 ## Yara Rules
 
 - [Yara Rule Structure Notes](https://github.com/echadbourne/FOR440-350/wiki/Yara-Rules)

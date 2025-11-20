@@ -1,7 +1,6 @@
 ## Ubuntu VMs
 
 - `sudo apt update && sudo apt install linux-virtual`
-- `lsmod | grep virtio` - Check if the drivers are installed
 
 ## Windows VMs
 

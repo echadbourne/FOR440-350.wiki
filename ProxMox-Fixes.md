@@ -2,6 +2,8 @@
 
 - `sudo apt update && sudo apt install linux-virtual`
 
+Reboot
+
 ## Windows VMs
 
 Search "Windows virtio drivers"
